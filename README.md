@@ -21,7 +21,7 @@ PurrClean uses only the Python standard library. You do not need `pip`.
 ## Install
 
 ```bash
-git clone https://github.com/<your-user>/PurrClean.git
+git clone https://github.com/endclosure/PurrClean.git
 cd PurrClean
 chmod +x main.py
 mkdir -p ~/.local/bin
@@ -86,14 +86,14 @@ git init
 git add .
 git commit -m "Initial commit: PurrClean"
 git branch -M main
-git remote add origin git@github.com:<your-user>/PurrClean.git
+git remote add origin git@github.com:endclosure/PurrClean.git
 git push -u origin main
 ```
 
 Use the HTTPS URL if you do not use SSH keys:
 
 ```bash
-git remote add origin https://github.com/<your-user>/PurrClean.git
+git remote add origin https://github.com/endclosure/PurrClean.git
 ```
 
 If you have the GitHub CLI, you can do steps 1 and 2 at once:
