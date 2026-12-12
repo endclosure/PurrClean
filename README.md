@@ -76,32 +76,5 @@ rm ~/.local/bin/purrclean
 rm -rf ~/PurrClean
 ```
 
-## Upload to Git as PurrClean
-
-1. Make an empty repository on GitHub with the name `PurrClean`. Do not add a README, a license or a `.gitignore`.
-2. In the project folder, run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: PurrClean"
-git branch -M main
-git remote add origin git@github.com:endclosure/PurrClean.git
-git push -u origin main
-```
-
-Use the HTTPS URL if you do not use SSH keys:
-
-```bash
-git remote add origin https://github.com/endclosure/PurrClean.git
-```
-
-If you have the GitHub CLI, you can do steps 1 and 2 at once:
-
-```bash
-gh repo create PurrClean --public --source . --push
-```
-
-## License
 
 MIT
